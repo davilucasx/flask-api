@@ -23,7 +23,7 @@ Antes de começar, é necessário ter o Docker instalado na sua máquina.
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/api-funcionarios.git
+git clone https://github.com/davilucasx/flask.api.git
 ```
 
 ### 2. Entrar na pasta do projeto
