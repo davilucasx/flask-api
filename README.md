@@ -23,25 +23,25 @@ Antes de começar, é necessário ter o Docker instalado na sua máquina.
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/davilucasx/flask.api.git
+git clone https://github.com/davilucasx/flask-api.git
 ```
 
 ### 2. Entrar na pasta do projeto
 
 ```bash
-cd api-funcionarios
+cd flask-api
 ```
 
 ### 3. Criar a imagem Docker
 
 ```bash
-docker build -t api-funcionarios .
+docker build -t flask-api .
 ```
 
 ### 4. Executar o container
 
 ```bash
-docker run -p 5000:5000 api-funcionarios
+docker run -p 5000:5000 flask-api
 ```
 
 
